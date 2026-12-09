@@ -21,7 +21,8 @@ Once it's connected, just ask:
 In Claude Code:
 
 ```
-/plugin install theodorehq-loop --marketplace theodorehq/loop-claude-plugin
+/plugin marketplace add theodorehq/loop-claude-plugin
+/plugin install theodorehq-loop@theodorehq
 ```
 
 Then run `/mcp` to check that Loop shows as connected.
