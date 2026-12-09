@@ -12,7 +12,7 @@ Once it's connected, just ask:
 
 ## Requirements
 
-- A Mac with [Loop](https://theodorehq.com/loop/) installed, from our website or Setapp.
+- A Mac with [Loop](https://theodorehq.com/loop/) installed in Applications, from our website or Setapp.
 - Allow AI Apps turned on in Loop > Settings > AI Apps. It's off until you turn it on.
 - Claude Code, or Cowork running on your Mac. Claude's chat apps don't start tools on your computer, so they get the guidance only.
 
@@ -39,7 +39,7 @@ Only you can empty the Trash, manage your licence, or pick an area of the screen
 
 ## What This Plugin Runs and Sends
 
-- **Runs:** `scripts/start-loop`, a short shell script that finds Loop on your Mac (in Applications, your own Applications folder, Setapp, or by Loop's app id through Spotlight) and starts `loop-mcp`, the AI connection that ships inside Loop.
+- **Runs:** `scripts/start-loop`, a short shell script that looks for Loop in Applications (or Applications > Setapp) and starts `loop-mcp`, the AI connection that ships inside Loop.
 - **Sends:** nothing of its own. `loop-mcp` only talks to the Loop app on your Mac, and only while Allow AI Apps is on. Loop keeps your links and files in your own Cloudflare account; nothing runs on our servers.
 - **Shares with Claude:** what Claude asks Loop for in your conversation, such as link names and who opened them, becomes part of that conversation.
 - **Includes:** a skill (`skills/loop/SKILL.md`) that tells Claude how to use Loop's tools carefully.

@@ -15,8 +15,5 @@
   "documentationUrl": "https://theodorehq.com/loop/mcp/",
   "supportUrl": "https://support.theodorehq.com/loop/",
   "privacyPolicyUrl": "https://theodorehq.com/loop/privacy/",
-  "termsOfServiceUrl": "https://theodorehq.com/loop/terms/",
-  "network": {
-    "hosts": ["localhost"]
-  }
+  "termsOfServiceUrl": "https://theodorehq.com/loop/terms/"
 }
