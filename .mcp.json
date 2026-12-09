@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "loop": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/scripts/start-loop"
+    }
+  }
+}

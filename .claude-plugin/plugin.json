@@ -1,0 +1,22 @@
+{
+  "name": "theodorehq-loop",
+  "displayName": "Loop",
+  "version": "1.0.0",
+  "description": "Let Claude share files as tracked links and check who opened them, through the Loop app on your Mac.",
+  "author": {
+    "name": "Theodore HQ",
+    "url": "https://theodorehq.com"
+  },
+  "homepage": "https://theodorehq.com/loop/",
+  "repository": "https://github.com/theodorehq/loop-claude-plugin",
+  "license": "MIT",
+  "keywords": ["file sharing", "document tracking", "links", "mac", "loop"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://theodorehq.com/loop/mcp/",
+  "supportUrl": "https://support.theodorehq.com/loop/",
+  "privacyPolicyUrl": "https://theodorehq.com/loop/privacy/",
+  "termsOfServiceUrl": "https://theodorehq.com/loop/terms/",
+  "network": {
+    "hosts": ["localhost"]
+  }
+}

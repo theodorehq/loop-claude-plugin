@@ -1,0 +1,17 @@
+{
+  "name": "theodorehq",
+  "owner": {
+    "name": "Theodore HQ",
+    "url": "https://theodorehq.com"
+  },
+  "metadata": {
+    "description": "Claude plugins for Theodore HQ's Mac apps."
+  },
+  "plugins": [
+    {
+      "name": "theodorehq-loop",
+      "source": "./",
+      "description": "Let Claude share files as tracked links and check who opened them, through the Loop app on your Mac."
+    }
+  ]
+}

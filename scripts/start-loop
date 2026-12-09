@@ -1,0 +1,25 @@
+#!/bin/sh
+# Starts loop-mcp, the AI connection that ships inside the Loop Mac app.
+# It finds Loop on this Mac and hands over to it. It downloads nothing and sends nothing anywhere:
+# loop-mcp only talks to the Loop app on this Mac, and only while Allow AI Apps is on in Loop.
+
+helper="Contents/MacOS/loop-mcp"
+
+# Where Loop is usually installed: Applications, the person's own Applications folder, Setapp.
+for app in "/Applications/Loop.app" "$HOME/Applications/Loop.app" "/Applications/Setapp/Loop.app"; do
+  if [ -x "$app/$helper" ]; then
+    exec "$app/$helper"
+  fi
+done
+
+# Anywhere else, found by Loop's app id (the direct copy, then the Setapp copy).
+# Copies in the Bin or on a disk image are skipped.
+for id in com.theodorehq.trace com.th.loop-setapp; do
+  app=$(mdfind "kMDItemCFBundleIdentifier == '$id'" 2>/dev/null | grep -v -e '/.Trash/' -e '^/Volumes/' -e '/AppTranslocation/' | head -n 1)
+  if [ -n "$app" ] && [ -x "$app/$helper" ]; then
+    exec "$app/$helper"
+  fi
+done
+
+echo "Loop isn't installed on this Mac. Install Loop from https://theodorehq.com/loop/, then turn on Allow AI Apps in Loop > Settings > AI Apps." >&2
+exit 1
