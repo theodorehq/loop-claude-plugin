@@ -1,4 +1,4 @@
-# Loop for Claude
+# Loop for Mac
 
 Let Claude share files as tracked links and check who opened them, through the [Loop](https://theodorehq.com/loop/) app on your Mac.
 

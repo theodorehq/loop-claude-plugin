@@ -1,6 +1,6 @@
 {
   "name": "theodorehq-loop",
-  "displayName": "Loop",
+  "displayName": "Loop for Mac",
   "version": "1.0.0",
   "description": "Let Claude share files as tracked links and check who opened them, through the Loop app on your Mac.",
   "author": {
